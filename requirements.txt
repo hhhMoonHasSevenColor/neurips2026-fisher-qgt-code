@@ -1,0 +1,12 @@
+# Core numerics
+numpy>=1.24,<2.0
+matplotlib>=3.7
+
+# Classical experiments (Sec. 3)
+torch>=2.0
+transformers>=4.30
+datasets>=2.14
+pytorch-optimizer>=3.10  # SOAP, FAdam, Sophia variants used in Sec. 3.4
+
+# Quantum experiments (Sec. 4)
+pennylane>=0.34

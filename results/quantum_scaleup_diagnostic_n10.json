@@ -1,0 +1,13 @@
+{
+  "n_qubits": 10,
+  "n_macro_layers": 2,
+  "n_params": 60,
+  "t_block": 5.183233261108398,
+  "t_diag": 1.8859596252441406,
+  "norm_block": 1.58220834873701,
+  "norm_diag": 1.5797489097176123,
+  "norm_block_minus_diag": 0.08818526554425835,
+  "t_full": 384.4095723628998,
+  "norm_full": 1.5974271973761798,
+  "norm_full_minus_block": 0.21997816278899326
+}
